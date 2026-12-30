@@ -1,0 +1,9 @@
+Station: USGS 01646500 POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA
+URL: https://waterservices.usgs.gov/nwis/iv/?format=rdb&sites=01646500&startDT=2024-01-09&endDT=2024-01-16&parameterCd=00060,00065
+Monitoring Location Page: https://waterdata.usgs.gov/monitoring-location/01646500/
+Date Range: 2024-01-09 00:00 EST to 2024-01-16 23:45 EST (8 days, 768 continuous 15-minute readings, high-water event period)
+Original Parameters:
+  - 00060: Discharge, cubic feet per second (cfs)
+  - 00065: Gage height, feet (ft)
+Citation/License: U.S. Geological Survey, Department of the Interior. Public domain / Open government data (USGS Data Policy).
+Download Date: 2026-10-13 (Retrieved USGS gauge event series)

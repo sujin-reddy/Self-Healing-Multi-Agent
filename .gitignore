@@ -1,0 +1,42 @@
+# Python & venv
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local DB, state & secrets
+*.db
+*.sqlite3
+ui_cases.json
+.env
+
+# Paper, results, screenshots & archives
+paper_data/
+paper_data.zip
+results/
+docs/
+*.png
+*.jpg
+*.pdf
+*.docx
+*.zip
+
+# One-off paper / rating / screenshot scripts & notes
+apply_ratings.py
+audit.md
+check_grounded.py
+check_rh_plans.py
+generate_rating_sheet.py
+gen_claims_check.py
+gen_config_check.py
+gen_diff_v2.py
+gen_rating_sheet.py
+run_routing_v2.py
+take_screenshots.py
+take_screenshots_pw.py
+rating_sheet.*
+usability_*
+PROJECT_HANDOVER.md
+system_info.txt
+pulsegrid_new_version_complete_details.md
