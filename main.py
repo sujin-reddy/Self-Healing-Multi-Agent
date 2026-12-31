@@ -1,4 +1,4 @@
-"""Main LangGraph workflow wiring and execution pipeline for PulseGrid AI.
+"""Main LangGraph workflow wiring and execution pipeline for HGAP.
 
 Single source of truth for the graph (graph.py re-exports from here).
 Every run is timed and recorded in the metrics log (metrics.py).
@@ -61,7 +61,7 @@ app_graph = workflow.compile()
 
 def _initial_state(input_telemetry: Dict[str, Any]) -> AgentState:
     return {
-        "messages": ["[START] Initializing PulseGrid pipeline execution."],
+        "messages": ["[START] Initializing HGAP pipeline execution."],
         "telemetry_data": input_telemetry,
         "anomaly_detected": False,
         "root_cause": "",
@@ -109,7 +109,7 @@ if __name__ == "__main__":
             "load_mw": 169.0, "power_factor": 0.82,
         },
     }
-    print("Running PulseGrid AI pipeline via main.py...")
+    print("Running HGAP pipeline via main.py...")
     result_state = run_pipeline(sample_telemetry, ground_truth=True)
     print(f"Status: {result_state.get('status')}")
     print(f"Anomaly Detected: {result_state.get('anomaly_detected')}")

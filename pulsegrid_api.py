@@ -1,4 +1,4 @@
-"""PulseGrid API — FastAPI backend serving the HTML dashboard and live LangGraph pipeline execution.
+"""HGAP API — FastAPI backend serving the HTML dashboard and live LangGraph pipeline execution.
 
 Runs on port 8502:
     python -m uvicorn pulsegrid_api:app --port 8502
@@ -38,7 +38,7 @@ from state import AgentState
 
 init_db()
 
-app = FastAPI(title="PulseGrid AI Server", version="2.0")
+app = FastAPI(title="HGAP Server", version="2.0")
 
 app.add_middleware(
     CORSMiddleware,
@@ -207,7 +207,7 @@ async def sse_pipeline_runner(req: RunRequest) -> AsyncGenerator[str, None]:
             outcome = "unverified"
 
         state: AgentState = {
-            "messages": ["[START] Initializing PulseGrid execution."],
+            "messages": ["[START] Initializing HGAP execution."],
             "telemetry_data": input_telemetry,
             "anomaly_detected": False,
             "root_cause": "",

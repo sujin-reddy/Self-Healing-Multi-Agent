@@ -1,4 +1,4 @@
-"""Automated headless Chrome DevTools test for PulseGrid AI Dashboard."""
+"""Automated headless Chrome DevTools test for HGAP Dashboard."""
 
 import asyncio
 import base64
@@ -91,8 +91,8 @@ async def run_browser_tests():
             # Test 1: Document title and DOM readiness
             res = await send_cmd("Runtime.evaluate", {"expression": "document.title"})
             title = res.get("result", {}).get("value", "")
-            print(f"   [CHECK 1] Page Title: '{title}' -> {'PASS' if 'PulseGrid' in title else 'FAIL'}")
-            assert "PulseGrid" in title
+            print(f"   [CHECK 1] Page Title: '{title}' -> {'PASS' if 'HGAP' in title else 'FAIL'}")
+            assert "HGAP" in title
 
             # Test 2: Check live connection status chip
             res = await send_cmd(

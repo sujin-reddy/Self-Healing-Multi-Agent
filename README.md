@@ -1,4 +1,6 @@
-# PulseGrid AI
+# HGAP
+
+> Note: "pulsegrid" in file and variable names is the project's earlier working name.
 
 Autonomous monitoring and self-healing for critical infrastructure. One LangGraph pipeline
 handles any registered domain (energy grid, data center, water/environment):
@@ -10,7 +12,7 @@ handles any registered domain (energy grid, data center, water/environment):
 ```bash
 pip install -r requirements.txt
 ollama pull qwen2.5          # local LLM; without it the app uses a deterministic fallback
-streamlit run app.py
+python -m uvicorn pulsegrid_api:app --port 8502
 ```
 
 If Ollama is not running the app still works: diagnoses/plans fall back to rule-based text

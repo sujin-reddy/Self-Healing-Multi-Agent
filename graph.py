@@ -8,7 +8,7 @@ from main import run_pipeline as run_pulsegrid_workflow
 
 
 def build_pulsegrid_graph():
-    """Return the compiled PulseGrid graph."""
+    """Return the compiled HGAP graph."""
     return pulsegrid_app
 
 

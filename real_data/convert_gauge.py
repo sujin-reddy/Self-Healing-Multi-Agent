@@ -1,4 +1,4 @@
-"""convert_gauge.py — Converts USGS RDB gauge data to metric water_real.csv for PulseGrid AI.
+"""convert_gauge.py — Converts USGS RDB gauge data to metric water_real.csv for HGAP.
 
 Conversions:
   1 ft = 0.3048 m

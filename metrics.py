@@ -1,4 +1,4 @@
-"""Pipeline metrics & decision audit log for PulseGrid AI.
+"""Pipeline metrics & decision audit log for HGAP.
 
 One row per pipeline run in `pipeline_events` (same SQLite file as the
 intervention memory). Records what happened (detection, risk, decision) and

@@ -1,4 +1,4 @@
-"""SQLite persistent intervention memory for PulseGrid AI preventive interventions."""
+"""SQLite persistent intervention memory for HGAP preventive interventions."""
 
 from __future__ import annotations
 

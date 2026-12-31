@@ -1,4 +1,4 @@
-"""Asynchronous worker nodes for PulseGrid AI LangGraph workflow.
+"""Asynchronous worker nodes for HGAP LangGraph workflow.
 
 Agents for Detection, Analysis & Preventive Interventions.
 """
@@ -373,7 +373,7 @@ async def investigation_node(state: AgentState) -> Dict[str, Any]:
     anomaly_type = state.get("detected_anomaly_type") or _extract_anomaly_type(telemetry, resolved_domain)
 
     prompt = (
-        f"You are the PulseGrid AI {domain_cfg.label} Diagnostic Agent.\n"
+        f"You are the HGAP {domain_cfg.label} Diagnostic Agent.\n"
         f"Analyze this anomalous telemetry dataset:\n"
         f"{json.dumps(telemetry, indent=2)}\n\n"
         f"Anomaly Classification: {anomaly_type}\n\n"
@@ -523,7 +523,7 @@ async def preventive_intervention_node(state: AgentState) -> Dict[str, Any]:
     )
 
     prompt = (
-        f"You are the PulseGrid AI Autonomous {domain_cfg.label} Intervention Dispatcher.\n"
+        f"You are the HGAP Autonomous {domain_cfg.label} Intervention Dispatcher.\n"
         f"Root cause:\n{root_cause}\n\n"
         f"Telemetry snapshot: {json.dumps(telemetry)}\n\n"
         f"{_breach_context(state)}"

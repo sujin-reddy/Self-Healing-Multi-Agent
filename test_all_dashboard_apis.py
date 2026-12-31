@@ -1,4 +1,4 @@
-"""Automated API Functional Test for PulseGrid AI Dashboard."""
+"""Automated API Functional Test for HGAP Dashboard."""
 
 import json
 import sys

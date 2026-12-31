@@ -1,4 +1,4 @@
-"""Fast, deterministic reflex layer (SIMULATED) for HGAP / PulseGrid v2.
+"""Fast, deterministic reflex layer (SIMULATED) for HGAP / HGAP v2.
 
 Enabled ONLY when PULSEGRID_REFLEX=on. Evaluates pre-approved reflex_rules
 from domain_config.py in milliseconds before the LLM is called.

@@ -1,4 +1,4 @@
-"""check_results.py — Read-only verification and paper metrics extractor for PulseGrid AI.
+"""check_results.py — Read-only verification and paper metrics extractor for HGAP.
 
 Usage:
     python check_results.py <results_folder>
@@ -47,7 +47,7 @@ def check_folder(target_dir: str):
         lines.append(msg)
 
     log("=" * 60)
-    log(f"PulseGrid AI — Results Analysis: {folder.name}")
+    log(f"HGAP — Results Analysis: {folder.name}")
     log("=" * 60)
 
     # 1. Completion Status

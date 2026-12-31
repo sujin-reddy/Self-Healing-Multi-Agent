@@ -1,4 +1,4 @@
-"""intervention_agent.py - PulseGrid AI Intervention Intelligence Agent (Intervention Agent).
+"""intervention_agent.py - HGAP Intervention Intelligence Agent (Intervention Agent).
 
 Question it answers:  "Did the response to this incident actually work?"
 
@@ -9,7 +9,7 @@ Flow:  before reading + action taken + after reading
        -> short explanation (LLM optional, rule-based fallback)
        -> stored in table `intervention_outcomes` (linked to intervention_memory)
 
-SAFETY RULES (same spirit as the rest of PulseGrid):
+SAFETY RULES (same spirit as the rest of HGAP):
   * The LLM NEVER decides the outcome status. Code does. The LLM only writes the explanation.
   * Recommendations are NEVER executed. Every follow-up has executed=False.
   * No post-action data  ->  status is "unverified". Never guessed.
@@ -211,17 +211,17 @@ def _attribution(action_source: str, approval_status: str) -> str:
 
 
 def _credit(attribution: str, status: str) -> str:
-    """'possible' only for PulseGrid's own approved/auto plan that helped. Never 'proven'."""
+    """'possible' only for HGAP's own approved/auto plan that helped. Never 'proven'."""
     if attribution == "pulsegrid_plan" and status in ("resolved", "partially_resolved"):
         return "possible"
     return "none"
 
 
 _ATTRIBUTION_TEXT = {
-    "control_system": "The existing control system acted; PulseGrid takes no credit.",
-    "pulsegrid_plan": "PulseGrid's plan was executed. Credit is possible but not proven (no baseline).",
-    "operator_manual": "An operator acted manually; PulseGrid takes no credit.",
-    "no_action_recorded": "No action was recorded, so any change is not attributed to PulseGrid.",
+    "control_system": "The existing control system acted; HGAP takes no credit.",
+    "pulsegrid_plan": "HGAP's plan was executed. Credit is possible but not proven (no baseline).",
+    "operator_manual": "An operator acted manually; HGAP takes no credit.",
+    "no_action_recorded": "No action was recorded, so any change is not attributed to HGAP.",
     "not_executed": "The plan was rejected and not executed.",
     "awaiting_approval": "The plan is waiting for operator approval.",
 }
@@ -342,7 +342,7 @@ async def enrich_with_llm(report: Dict[str, Any]) -> Dict[str, Any]:
             "Explain this incident outcome in 2-3 short, simple sentences.\n"
             f"Facts (final, do not change them):\n{json.dumps(facts, default=str)}\n"
             "Rules: do not change the outcome status; do not invent numbers; do not say any action "
-            "was executed other than action_taken; do not claim PulseGrid caused the result."
+            "was executed other than action_taken; do not claim HGAP caused the result."
         )
         llm = _get_llm()
         resp = await llm.ainvoke([

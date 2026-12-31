@@ -1,4 +1,4 @@
-"""Domain configuration registry for PulseGrid AI multi-domain routing.
+"""Domain configuration registry for HGAP multi-domain routing.
 
 Each operating domain (energy_grid, datacenter, water_env, ...) defines its
 own metric thresholds, routing aliases, and simulation ranges here. Adding a

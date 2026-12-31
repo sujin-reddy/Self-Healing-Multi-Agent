@@ -1,4 +1,4 @@
-"""State definition for the PulseGrid AI multi-agent workflow."""
+"""State definition for the HGAP multi-agent workflow."""
 
 import operator
 from typing import Annotated, Any, Dict, List, Literal, Optional, TypedDict
@@ -24,7 +24,7 @@ WorkflowStatus = Literal["monitoring", "investigating", "intervening", "pending_
 
 
 class AgentState(TypedDict, total=False):
-    """Shared state object passed across nodes in the PulseGrid AI workflow.
+    """Shared state object passed across nodes in the HGAP workflow.
 
     Attributes:
         messages: List of messages/logs appended via operator.add reducer across nodes.

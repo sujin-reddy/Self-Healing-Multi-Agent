@@ -1,4 +1,4 @@
-"""Reproducible experiment runner for PulseGrid AI.
+"""Reproducible experiment runner for HGAP.
 
 Runs simulated scenarios (nominal / single-metric anomaly / compound anomaly) for
 every registered domain — or replays a real CSV — through the full pipeline in an
